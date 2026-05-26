@@ -1,0 +1,2048 @@
+* body,html{
+    margin: 0;
+    padding: 0;
+     font-family: 'poppins', sans-serif;
+    box-sizing: border-box;
+}
+/* =========================
+   HERO + LOGO + MENU ONLY
+========================= */
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("İMG/6.FOTO.jpg");
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.menu {
+    width: 100%;
+    height: 115px;
+    position: relative;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.menu #logo {
+    float: left;
+    height: 100px;
+    line-height: 100px;
+}
+
+.logoe {
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+    padding-left: 35px;
+}
+
+/* Desktop Menu */
+
+#rmenu {
+    float: right;
+    margin: 18px 0 0 0;
+    padding-left: 18px;
+    list-style: none;
+    background: #ffffff;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+#rmenu li {
+    float: left;
+}
+
+.menu-item {
+    display: inline-block;
+    padding: 15px 20px;
+    height: 30px;
+    line-height: 30px;
+    text-decoration: none;
+    color: #000000;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.menu-item:hover,
+.menu-item:focus {
+    background-color: rgba(160, 156, 152, 0.377);
+}
+
+/* Mobile Button */
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+}
+
+/* Hero Title */
+
+.title {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 150px;
+    -webkit-text-stroke: 1px #ffffff;
+    color: transparent;
+    background-image: linear-gradient(#ffffff, #ffffff);
+    background-repeat: no-repeat;
+    -webkit-background-clip: text;
+    background-position: -760px 0;
+    animation: backcolor 5s linear infinite alternate;
+    white-space: nowrap;
+    z-index: 1;
+}
+.title {
+    position: absolute;
+    top: 37%;
+    left: 49.5%;
+    transform: translate(-50%, -50%);
+
+    font-size: 150px;
+    white-space: nowrap;
+
+    -webkit-text-stroke: 1px #fff;
+    color: transparent;
+    background-image: linear-gradient(#fff, #fff);
+    background-repeat: no-repeat;
+    -webkit-background-clip: text;
+    background-position: -1000px 0;
+    animation: backcolor 5s linear infinite alternate;
+}
+.title7 {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 150px;
+    -webkit-text-stroke: 1px #ffffff;
+    color: transparent;
+    background-image: linear-gradient(#ffffff, #ffffff);
+    background-repeat: no-repeat;
+    -webkit-background-clip: text;
+    background-position: -760px 0;
+    animation: backcolor 5s linear infinite alternate;
+    white-space: nowrap;
+    z-index: 1;
+}
+.title8 {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 150px;
+    -webkit-text-stroke: 1px #ffffff;
+    color: transparent;
+    background-image: linear-gradient(#ffffff, #ffffff);
+    background-repeat: no-repeat;
+    -webkit-background-clip: text;
+    background-position: -760px 0;
+    animation: backcolor 5s linear infinite alternate;
+    white-space: nowrap;
+    z-index: 1;
+}
+
+@keyframes backcolor {
+    100% {
+        background-position: 0 0;
+    }
+}
+
+/* =========================
+   TABLET + MOBILE MENU
+========================= */
+
+@media (max-width: 1000px) {
+
+    .hero {
+        height: 430px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .menu {
+        height: 85px;
+        position: relative;
+        z-index: 1000;
+    }
+
+    .menu #logo {
+        float: left !important;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: auto;
+        height: 85px;
+        line-height: 85px;
+        text-align: left;
+        z-index: 2000;
+    }
+
+    .logoe {
+        font-size: 24px;
+        padding-left: 25px;
+        padding-right: 0;
+        color: #ffffff;
+        text-align: left;
+    }
+    
+
+    .hamburger {
+        display: block;
+        position: absolute;
+        top: 22px;
+        right: 24px;
+        left: auto;
+        font-size: 34px;
+        color: #000000;
+        background: rgba(255, 255, 255, 0.98);
+        cursor: pointer;
+        border-top-left-radius: 4px;
+        border-top-right-radius: 4px;
+        border-bottom-left-radius: 4px;
+        border-bottom-right-radius: 4px;
+        z-index: 3000;
+      
+    }
+
+    #rmenu {
+        position: fixed;
+        top: 0;
+        right: -280px;
+        width: 260px;
+        height: 100vh;
+        margin: 0;
+        padding: 90px 0 0 0;
+        background: rgba(255, 255, 255, 0.98);
+        border-radius: 0;
+        list-style: none;
+        transition: right 0.4s ease;
+        z-index: 2500;
+        float: none;
+    }
+
+    #rmenu li {
+        float: none;
+        width: 100%;
+    }
+
+    .menu-item {
+        display: block;
+        width: 100%;
+        height: auto;
+        line-height: normal;
+        padding: 18px 25px;
+        color: #000000;
+        font-size: 18px;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    #menu-toggle:checked ~ #rmenu {
+        right: 0;
+    }
+
+    .title {
+        top: 60%;
+        left: 50%;
+        font-size: 72px;
+        background-position: -350px 0;
+        white-space: nowrap;
+    }
+    
+    .title7 {
+        top: 60%;
+        left: 50%;
+        font-size: 72px;
+        background-position: -350px 0;
+        white-space: nowrap;
+    }
+    
+    .title8 {
+        top: 60%;
+        left: 50%;
+        font-size: 72px;
+        background-position: -350px 0;
+        white-space: nowrap;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .hero {
+        height: 360px;
+    }
+
+    .logoe {
+        font-size: 20px;
+        padding-left: 18px;
+    }
+
+    .hamburger {
+        font-size: 32px;
+        top: 22px;
+        right: 18px;
+    }
+
+    #rmenu {
+        width: 240px;
+        right: -260px;
+    }
+
+    .menu-item {
+        font-size: 17px;
+        padding: 16px 22px;
+    }
+
+    .title {
+        top: 62%;
+        left: 50%;
+        font-size: 48px;
+        background-position: -260px 0;
+    }
+
+      .title7 {
+        top: 62%;
+        left: 50%;
+        font-size: 48px;
+        background-position: -260px 0;
+    }
+      .title8 {
+        top: 62%;
+        left: 50%;
+        font-size: 48px;
+        background-position: -260px 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================
+   LANGUAGE DROPDOWN
+========================= */
+
+.language-box {
+    position: relative;
+}
+
+.language-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.language-btn i {
+    font-size: 16px;
+}
+
+.language-menu {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    min-width: 150px;
+    background: #ffffff;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+    z-index: 9999;
+}
+
+.language-menu li {
+    float: none !important;
+    width: 100%;
+}
+
+.language-menu li a {
+    display: block;
+    padding: 14px 18px;
+    text-decoration: none;
+    color: #000000;
+    font-weight: 700;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.language-menu li a:hover {
+    background-color: rgba(160, 156, 152, 0.25);
+}
+
+/* يظهر عند المرور بالماوس */
+.language-box:hover .language-menu {
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.ethics-section {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.88),
+      rgba(0, 0, 0, 0.88)
+    ),
+    url("İMG/6.FOTO.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 70px 30px;
+}
+
+.ethics-content {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 55px;
+}
+
+.ethics-text {
+  flex: 1;
+  color: white;
+}
+
+.ethics-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.ethics-text h2 {
+  font-size: 36px;
+  margin: 0;
+  font-weight: 800;
+}
+
+.gold-line {
+  width: 70px;
+  height: 3px;
+  background-color: #ffffff;
+  margin: 18px 0 25px;
+}
+
+.ethics-text p {
+  color: #d9e2ee;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 600px;
+}
+
+.ethics-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  background-color: #ffffff;
+  color: #000000;
+  padding: 15px 30px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.ethics-btn:hover {
+  background-color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.ethics-image {
+  flex: 1;
+}
+
+.ethics-image img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 22px;
+  display: block;
+}
+
+/* للجوال */
+@media (max-width: 768px) {
+  .ethics-content {
+    flex-direction: column;
+  }
+
+  .ethics-text h2 {
+    font-size: 28px;
+  }
+
+  .ethics-image img {
+    height: 300px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* العنوان */
+
+.services {
+
+  max-width: 1200px;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+.services h1 {
+
+  font-size: 36px;
+
+  font-weight: 800;
+
+  margin-bottom: 15px;
+
+  color: #0f172a;
+
+}
+
+.subtitle {
+
+  font-size: 18px;
+
+  color: #6b7280;
+
+  margin-bottom: 60px;
+
+}
+
+/* الكروت */
+
+.cards {
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 35px;
+
+}
+
+.card {
+
+  background: #fff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 18px;
+
+  padding: 35px;
+
+  text-align: left;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+
+  transition: 0.3s ease;
+
+}
+
+.card:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+
+}
+
+.card h2 {
+
+  font-size: 24px;
+
+  margin-bottom: 20px;
+
+  color: #111827;
+
+}
+
+.card p {
+
+  font-size: 16px;
+
+  line-height: 1.8;
+
+  color: #6b7280;
+
+  margin-bottom: 25px;
+
+}
+
+/* القائمة */
+
+.features {
+
+  list-style: none;
+
+}
+
+.features li {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 18px;
+
+  font-size: 15px;
+
+  color: #1f2937;
+
+}
+
+/* علامة الصح */
+
+.check {
+
+  width: 22px;
+
+  height: 22px;
+
+  background: #f8f3ec;
+
+  color: #c79a4b;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 13px;
+
+  font-weight: bold;
+
+}
+
+/* موبايل */
+
+@media (max-width: 768px) {
+
+  .cards {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .services h1 {
+
+    font-size: 30px;
+
+  }
+
+  .card {
+
+    padding: 28px;
+
+    }
+}
+
+
+
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+h1{
+    color: #333;
+    margin-bottom: 60px;
+}
+
+iframe{
+    width: 80%;
+    height: 300px;
+}
+
+
+.pe{
+    text-align: center;
+    font-size: 19px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    width: 100%;
+    position: 50px;
+    bottom: 0;
+    background: linear-gradient( #000000);
+    color: #fff;
+    padding: 50px 0 30px;
+    font-size: 13px;
+    line-height: 20px;
+}
+.row1{
+    width: 85%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.col1{
+    flex-basis: 25%;
+    padding: 15px;
+    padding-top: 10px;
+     color: #ffffff;
+}
+
+
+.col1:nth-child(2), .col1:nth-child(3){
+   flex-basis: 15%;
+}
+
+
+.logo1{
+    width: 100px;
+    margin-bottom: 30px;
+}
+.col1 .h3{
+    width: fit-content;
+    margin-bottom: 40px;
+    position: relative;
+}
+.email-id{
+    width: fit-content;
+    border-bottom: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+.links1 .Links .links2{
+    text-decoration: none;
+    color: #ffffff;
+    padding-top: 10px;
+}
+
+
+.links1{
+      color: #ffffff;
+    }
+
+
+
+form{
+    padding-bottom: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ffffff;
+    margin-bottom: 45px;
+}
+form .far{
+    font-size: 18px;
+    margin-right: 10px;
+}
+.m{
+
+    display: inline-block;
+    padding: 15px 20px;
+    height: 30px;
+    line-height: 30px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    }
+form input{
+    width: 100%;
+    background: transparent;
+    color: #ccc;
+    border: 0;
+    outline: none;
+}
+form button{
+    background: transparent;
+    border: 0;
+    outline: none;
+    cursor: pointer;
+}
+form button .fas{
+    font-size: 16px;
+    color: #ccc;
+}
+.social-icons .fab{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    font-size: 20px;
+    color: #000;
+    background: #fff;
+    margin-right: 15px;
+    cursor: pointer;
+}
+hr{
+    width: 90%;
+    border: 0;
+    border-bottom: 1px solid #ccc;
+    margin: 20px auto;
+}
+
+.copyright{
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width: 700px){
+    footer{
+        bottom: unset;
+    }
+    .col1{
+        flex-basis: 100%;
+    }
+    .col1:nth-child(2), .col1:nth-child(3){
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 990px) {
+    /* Hero alanını daha esnek yap */
+    .hero {
+        height: auto;
+    }
+
+    /* Menüdeki öğeleri dikey hizala, yükseklikleri vb. düzenle */
+    .menu {
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .menu > ul {
+        float: none; /* float kaldır */
+        display: flex;
+        flex-direction: column; /* menüyü dikey yap */
+        width: 100%;
+        margin: 0;
+    }
+    .menu > ul > li {
+        float: none;
+        width: 100%;
+    }
+    .menu-item {
+        display: block;
+        text-align: center;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    /* Logo boyutunu küçültme vb. ayar */
+    .im {
+        width: 60px;
+        padding-left: 0;
+    }
+
+    /* Büyük başlıkların konum ve boyutlarını düzenle */
+    .title,
+    .titl,
+    .title1,
+    .titl2 {
+        position: static;
+        transform: none;
+        text-align: center;
+        font-size: 50px; /* Daha küçük yazı boyutu */
+        margin: 20px 0;
+    }
+}
+
+@media (max-width: 990px) {
+    /* Menüde dikey hizalama örneği */
+    .menu {
+      display: flex;
+      flex-direction: column; 
+      align-items: flex-start; 
+      justify-content: flex-start;
+      height: auto;
+    }
+  
+    /* Üst menü öğelerini dikey gösterme isteğe göre */
+    .menu > ul {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+    .menu > ul > li {
+      width: 100%;
+      position: relative; 
+    }
+    /* Alt menünün de mobilde (max-width: 990px) farklı açılma stili */
+    .sap-contect {
+      position: static;         /* absolute iptal, mobilde altında yığılacak */
+      transform: none;         /* scaleY iptal */
+      max-height: 0;           /* isterseniz yine animasyon uygulanabilir */
+      transition: max-height 0.3s ease-in;
+    }
+    .menu ul li:hover .sap-contect {
+      max-height: 500px;       /* yeterli bir büyük değer verilir */
+    }
+  
+    /* Menü linkleri */
+    .menu-item {
+      display: block;
+      text-align: center;
+      padding: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+  
+    /* Alt menü linklerinde (sap-durop) de benzer şekilde */
+    .sap-durop ul li a {
+      display: block;
+      padding: 10px 20px;
+      border-bottom: 1px solid rgba(135, 88, 49, 0.2);
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+/* نخفي زر التحكم في اللابتوب */
+#menu-toggle {
+    display: none;
+}
+
+/* نخفي زر الثلاثة خطوط في اللابتوب */
+.hamburger {
+    display: none;
+}
+
+/* للجوال والآيباد */
+@media (max-width: 1000px) {
+
+    .menu {
+        height: 80px;
+        position: relative;
+        z-index: 1000;
+    }
+
+    .menu #logo {
+        height: 80px;
+        line-height: 80px;
+    }
+
+    .logoe {
+        font-size: 22px;
+        padding-left: 20px;
+    }
+
+    .hamburger {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 34px;
+        color: white;
+        cursor: pointer;
+        z-index: 3000;
+    }
+
+    #rmenu {
+        position: fixed;
+        top: 0;
+        right: -280px;
+        width: 260px;
+        height: 100vh;
+        margin: 0;
+        padding: 90px 0 0 0;
+        background: rgba(255, 255, 255, 0.97);
+        border-radius: 0;
+        list-style: none;
+        transition: right 0.4s ease;
+        z-index: 2000;
+        float: none;
+    }
+
+    #rmenu li {
+        float: none;
+        width: 100%;
+    }
+
+    .menu-item {
+        display: block;
+        width: 100%;
+        height: auto;
+        line-height: normal;
+        padding: 18px 25px;
+        color: #000;
+        font-size: 18px;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        box-sizing: border-box;
+    }
+
+    #menu-toggle:checked ~ #rmenu {
+        right: 0;
+    }
+
+    .title {
+        font-size: 65px;
+        top: 60%;
+        left: 50%;
+        background-position: -350px 0;
+    }
+}
+
+/* للجوالات الصغيرة */
+@media (max-width: 480px) {
+
+    .logoe {
+        font-size: 20px;
+        padding-left: 15px;
+    }
+
+    .hamburger {
+        font-size: 32px;
+        top: 20px;
+        right: 18px;
+    }
+
+    #rmenu {
+        width: 240px;
+        right: -260px;
+    }
+
+    .menu-item {
+        font-size: 17px;
+        padding: 16px 22px;
+    }
+
+    .title {
+        font-size: 20px;
+        top: 42%;
+        left: 80%;
+        background-position: -260px 0;
+    }
+}
+/* تثبيت اسم الشركة في اليسار في الصفحة العربية */
+@media (max-width: 768px) {
+
+    .menu #logo {
+        float: left !important;
+        position: absolute;
+        left: 0;
+        right: auto;
+        text-align: left;
+    }
+
+    .logoe {
+        direction: rtl;
+        text-align: left;
+        padding-left: 20px;
+        padding-right: 0;
+    }
+
+    .hamburger {
+        right: 20px;
+        left: auto;
+    }
+}
+
+@media (max-width: 1000px) {
+    .hamburger {
+        color: black !important;
+    }
+}
+
+
+/* تثبيت اسم الشركة في اليسار في الصفحة العربية */
+@media (max-width: 480pxpx) {
+
+    .menu #logo {
+        float: right !important;
+        position: absolute;
+        left: 0;
+        right: auto;
+        text-align: right;
+    }
+
+    .logoe {
+        direction: rtl;
+        text-align: right;
+        padding-left: 20px;
+        padding-right: 0;
+    }
+
+    .hamburger {
+        right: 20px;
+        left: auto;
+    }
+
+}
+
+
+/* تثبيت اسم الشركة في اليسار في الصفحة العربية */
+@media (max-width: 1000px) {
+
+    .menu #logo {
+        float: right !important;
+        position: absolute;
+        left: 0;
+        right: auto;
+        text-align: right;
+    }
+
+    .logoe {
+        direction: rtl;
+        text-align: right;
+        padding-left: 20px;
+        padding-right: 0;
+    }
+
+    .hamburger {
+        right: 20px;
+        left: auto;
+    }
+
+}
+
+
+
+
+
+
+
+
+@media (max-width: 400px) {
+
+    .hero {
+        height: 900px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .menu {
+        height: 85px;
+    }
+
+    .menu #logo {
+        height: 100px;
+        line-height: 85px;
+    }
+
+    .logoe {
+        font-size: 22px;
+        padding-left: 20px;
+    }
+
+    .title {
+        top: 68%;
+        left: 50%;
+        font-size: 500px;
+        background-position: -280px 0;
+    }
+
+    .title7 {
+        top: 68%;
+        left: 50%;
+        font-size: 500px;
+        background-position: -280px 0;
+    }
+    .title8 {
+        top: 68%;
+        left: 50%;
+        font-size: 500px;
+        background-position: -280px 0;
+    }
+}
+
+
+/* ==================================================
+   FINAL RESPONSIVE FIX
+   1000px / 750px / 450px / 390px / 380px
+   ضعي هذا الكود في آخر ملف CSS
+================================================== */
+
+
+/* =========================
+   1000px - Tablet + Large Mobile
+========================= */
+
+@media (max-width: 1000px) {
+
+    body,
+    html {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .hero {
+        height: 430px;
+        background-position: center;
+        background-size: cover;
+        position: relative;
+    }
+
+    .menu {
+        height: 85px;
+        position: relative;
+        z-index: 1000;
+        display: block;
+    }
+
+    .menu #logo {
+        float: left !important;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: auto;
+        height: 85px;
+        line-height: 85px;
+        text-align: left;
+        z-index: 2000;
+    }
+
+    .logoe {
+        font-size: 24px;
+        padding-left: 25px;
+        padding-right: 0;
+        color: #ffffff;
+        text-align: left;
+        white-space: nowrap;
+    }
+
+    .hamburger {
+        display: block;
+        position: absolute;
+        top: 22px;
+        right: 24px;
+        left: auto;
+        font-size: 34px;
+        color: #000000 !important;
+        background: rgba(255, 255, 255, 0.98);
+        cursor: pointer;
+        border-radius: 5px;
+        padding: 1px 8px;
+        z-index: 3000;
+        line-height: 1.2;
+    }
+
+    #rmenu {
+        position: fixed;
+        top: 0;
+        right: -280px;
+        width: 260px;
+        height: 100vh;
+        margin: 0;
+        padding: 90px 0 0 0;
+        background: rgba(255, 255, 255, 0.98);
+        border-radius: 0;
+        list-style: none;
+        transition: right 0.4s ease;
+        z-index: 2500;
+        float: none;
+        overflow-y: auto;
+    }
+
+    #rmenu li {
+        float: none;
+        width: 100%;
+    }
+
+    .menu-item {
+        display: block;
+        width: 100%;
+        height: auto;
+        line-height: normal;
+        padding: 18px 25px;
+        color: #000000;
+        font-size: 18px;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    #menu-toggle:checked ~ #rmenu {
+        right: 0;
+    }
+
+    .language-box {
+        width: 100%;
+        position: relative;
+    }
+
+    .language-btn {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .language-menu {
+        position: static !important;
+        display: none;
+        width: 100%;
+        min-width: 100%;
+        background: #f5f5f5;
+        box-shadow: none;
+        border-radius: 0;
+        overflow: hidden;
+    }
+
+    .language-box:hover .language-menu,
+    .language-box:focus-within .language-menu {
+        display: block !important;
+    }
+
+    .language-menu li a {
+        padding: 14px 35px;
+        font-size: 16px;
+        background: #f5f5f5;
+    }
+
+    .title,
+    .title7,
+    .title8 {
+        position: absolute;
+        top: 60%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 72px;
+        white-space: nowrap;
+        background-position: -350px 0;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .services {
+        padding: 0 18px;
+    }
+
+    .card {
+        padding: 30px;
+    }
+
+    .ethics-content {
+        flex-direction: column;
+    }
+
+    .ethics-image img {
+        height: 320px;
+    }
+}
+
+
+/* =========================
+   750px - Tablet Small
+========================= */
+
+@media (max-width: 750px) {
+
+    .hero {
+        height: 400px;
+    }
+
+    .menu {
+        height: 82px;
+    }
+
+    .menu #logo {
+        height: 82px;
+        line-height: 82px;
+    }
+
+    .logoe {
+        font-size: 22px;
+        padding-left: 22px;
+    }
+
+    .hamburger {
+        font-size: 32px;
+        top: 21px;
+        right: 22px;
+    }
+
+    #rmenu {
+        width: 250px;
+        right: -260px;
+        padding-top: 88px;
+    }
+
+    .menu-item {
+        font-size: 17px;
+        padding: 17px 24px;
+    }
+
+    .title,
+    .title7,
+    .title8 {
+        top: 61%;
+        left: 50%;
+        font-size: 58px;
+        background-position: -310px 0;
+    }
+
+    .services h1 {
+        font-size: 30px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+        margin-bottom: 38px;
+    }
+
+    .card h2 {
+        font-size: 22px;
+    }
+
+    .card p {
+        font-size: 15px;
+    }
+
+    .ethics-section {
+        padding: 55px 22px;
+    }
+
+    .ethics-text h2 {
+        font-size: 28px;
+    }
+
+    .container {
+        height: auto;
+        padding: 45px 15px;
+    }
+
+    iframe {
+        width: 95%;
+        height: 300px;
+    }
+}
+
+
+/* =========================
+   450px - Mobile
+========================= */
+
+@media (max-width: 450px) {
+
+    .hero {
+        height: 370px;
+    }
+
+    .menu {
+        height: 78px;
+    }
+
+    .menu #logo {
+        height: 78px;
+        line-height: 78px;
+    }
+
+    .logoe {
+        font-size: 19px;
+        padding-left: 16px;
+        max-width: 230px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .hamburger {
+        font-size: 31px;
+        top: 20px;
+        right: 16px;
+        padding: 1px 7px;
+    }
+
+    #rmenu {
+        width: 240px;
+        right: -250px;
+        padding-top: 82px;
+    }
+
+    .menu-item {
+        font-size: 16px;
+        padding: 16px 22px;
+    }
+
+    .language-menu li a {
+        font-size: 15px;
+        padding: 14px 32px;
+    }
+
+    .title,
+    .title7,
+    .title8 {
+        top: 62%;
+        left: 50%;
+        font-size: 42px;
+        background-position: -260px 0;
+    }
+
+    .services {
+        padding: 0 14px;
+    }
+
+    .services h1 {
+        font-size: 27px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .card {
+        padding: 24px;
+        border-radius: 16px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+
+    .card p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .features li {
+        font-size: 14px;
+        align-items: flex-start;
+    }
+
+    .ethics-section {
+        padding: 45px 18px;
+    }
+
+    .ethics-text h2 {
+        font-size: 25px;
+    }
+
+    .ethics-text p {
+        font-size: 14px;
+    }
+
+    .ethics-image img {
+        height: 250px;
+    }
+
+    .container {
+        height: auto;
+        padding: 40px 12px;
+    }
+
+    .container h1 {
+        font-size: 25px;
+        margin-bottom: 25px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 260px;
+    }
+
+    .row1 {
+        width: 90%;
+    }
+
+    .col1 {
+        flex-basis: 100%;
+        padding: 12px 0;
+    }
+
+    .col1:nth-child(2),
+    .col1:nth-child(3) {
+        flex-basis: 100%;
+    }
+}
+
+
+/* =========================
+   390px - Small Mobile
+========================= */
+
+@media (max-width: 390px) {
+
+    .hero {
+        height: 355px;
+    }
+
+    .menu {
+        height: 76px;
+    }
+
+    .menu #logo {
+        height: 76px;
+        line-height: 76px;
+    }
+
+    .logoe {
+        font-size: 18px;
+        padding-left: 14px;
+        max-width: 210px;
+    }
+
+    .hamburger {
+        font-size: 29px;
+        top: 20px;
+        right: 14px;
+        padding: 1px 7px;
+    }
+
+    #rmenu {
+        width: 225px;
+        right: -235px;
+        padding-top: 80px;
+    }
+
+    .menu-item {
+        font-size: 15px;
+        padding: 15px 20px;
+    }
+
+    .language-menu li a {
+        font-size: 14px;
+        padding: 13px 30px;
+    }
+
+    .title,
+    .title7,
+    .title8 {
+        top: 61%;
+        left: 50%;
+        font-size: 36px;
+        background-position: -230px 0;
+    }
+
+    .services {
+        padding: 0 12px;
+    }
+
+    .services h1 {
+        font-size: 25px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+        margin-bottom: 28px;
+    }
+
+    .card {
+        padding: 21px;
+    }
+
+    .card h2 {
+        font-size: 19px;
+    }
+
+    .card p {
+        font-size: 13.5px;
+        line-height: 1.7;
+    }
+
+    .features li {
+        font-size: 13.5px;
+    }
+
+    .ethics-section {
+        padding: 40px 15px;
+    }
+
+    .ethics-text h2 {
+        font-size: 23px;
+    }
+
+    .ethics-text p {
+        font-size: 13.5px;
+    }
+
+    .ethics-image img {
+        height: 230px;
+    }
+
+    iframe {
+        height: 240px;
+    }
+
+    footer {
+        padding: 38px 0 24px;
+    }
+}
+
+
+/* =========================
+   380px - Extra Small Mobile
+========================= */
+
+@media (max-width: 380px) {
+
+    .hero {
+        height: 345px;
+    }
+
+    .menu {
+        height: 74px;
+    }
+
+    .menu #logo {
+        height: 74px;
+        line-height: 74px;
+    }
+
+    .logoe {
+        font-size: 17px;
+        padding-left: 12px;
+        max-width: 195px;
+    }
+
+    .hamburger {
+        font-size: 28px;
+        top: 19px;
+        right: 12px;
+        padding: 1px 7px;
+    }
+
+    #rmenu {
+        width: 215px;
+        right: -225px;
+        padding-top: 78px;
+    }
+
+    .menu-item {
+        font-size: 14.5px;
+        padding: 14px 18px;
+    }
+
+    .language-menu li a {
+        font-size: 14px;
+        padding: 13px 28px;
+    }
+
+    .title,
+    .title7,
+    .title8 {
+        top: 61%;
+        left: 50%;
+        font-size: 33px;
+        background-position: -215px 0;
+    }
+
+    .services h1 {
+        font-size: 24px;
+    }
+
+    .subtitle {
+        font-size: 13.5px;
+    }
+
+    .card {
+        padding: 19px;
+    }
+
+    .card h2 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 13px;
+    }
+
+    .features li {
+        font-size: 13px;
+    }
+
+    .ethics-section {
+        padding: 36px 13px;
+    }
+
+    .ethics-image img {
+        height: 220px;
+    }
+
+    .container {
+        padding: 35px 10px;
+    }
+
+    .container h1 {
+        font-size: 23px;
+    }
+
+    iframe {
+        height: 230px;
+    }
+
+    .m {
+        padding: 10px 0;
+        height: auto;
+        line-height: normal;
+    }
+}
